@@ -1,30 +1,20 @@
 # FoodDelivery_TimePrediction_Clustering
-# 📦 Ứng dụng các thuật toán Hồi Quy và K-Means trong dịch vụ giao đồ ăn
+# 📦 Applying Regression and K-Means Algorithms in Food Delivery Services
 
-## 📌 Giới thiệu
-Thời gian giao hàng là một yếu tố quan trọng ảnh hưởng trực tiếp đến mức độ hài lòng của khách hàng trong ngành dịch vụ giao đồ ăn. Bên cạnh đó, tài xế – mắt xích quan trọng trong chuỗi cung ứng – rất đa dạng về kinh nghiệm, kỹ năng và phong cách làm việc.  
+## 📌 Introduction
+This project focuses on two critical aspects of food delivery operations: **predicting delivery time** and **driver segmentation**, aiming to optimize operations and boost customer satisfaction.
 
-Do đó, việc dự đoán thời gian giao hàng và phân nhóm tài xế theo đặc điểm tương đồng sẽ giúp doanh nghiệp:
-- Tối ưu vận hành
-- Cải thiện dịch vụ
-- Phân bổ nguồn lực hợp lý
-### Mô hình dự đoán thời gian giao hàng bằng các thuật toán hồi quy
-- **Linear Regression**
-- **Decision Tree Regressor**
-- **Random Forest Regressor**
-**Đánh giá mô hình** bằng các chỉ số:
-- Mean Squared Error (MSE)
-- R-squared (R²)
-### Phân cụm tài xế bằng thuật toán K-Means
-Thuật toán K-Means được áp dụng để phân cụm tài xế dựa trên hành vi và đặc điểm vận hành. Việc kết hợp cả hai mô hình này giúp doanh nghiệp:
-- Dự đoán chính xác hơn thời gian giao hàng
-- Nhận diện nhóm tài xế có hiệu suất tương đồng
-- Xây dựng chính sách đào tạo, thưởng phạt và phân tuyến hợp lý
-- Tối ưu hóa trải nghiệm khách hàng
-**Dữ liệu sử dụng:** Food Delivery Dataset, thuộc lĩnh vực Logistics và dịch vụ giao đồ ăn, gồm 45.597 dòng và 20 cột.  
-## 🎯 Mục tiêu dự án
-- Phát triển mô hình dự đoán thời gian giao hàng chính xác và ổn định.
-- Phân cụm tài xế giúp doanh nghiệp hiểu rõ đặc điểm từng nhóm tài xế.
-- Tối ưu vận hành giao đồ ăn và nâng cao trải nghiệm khách hàng.
+### 1. Delivery Time Prediction (Regression)
+Developed and evaluated three regression models (**Linear Regression, Decision Tree, Random Forest**) to accurately forecast delivery time, assessed using MSE and R-squared ($R^2$).
 
+### 2. Driver Clustering (K-Means)
+Applied the **K-Means algorithm** to segment drivers based on operational behavior, enabling the business to:
+* Predict delivery time more precisely by leveraging cluster insights.
+* Identify driver groups for tailored training, incentives, and efficient resource allocation.
 
+**Data Used:** Food Delivery Dataset (45,597 records).
+
+## 🎯 Project Goals
+* Develop stable predictive models for delivery time.
+* Segment drivers for performance optimization.
+* Enhance overall food delivery operations and customer experience.
